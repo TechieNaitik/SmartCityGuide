@@ -224,4 +224,3 @@ This project is intended for educational and portfolio use.
 
 **G H Patel College of Engineering & Technology**
 CVM University, Bakrol, Anand
-Department of Computer Engineering
